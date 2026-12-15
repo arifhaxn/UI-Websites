@@ -7,3 +7,5 @@
 5. Premium Loaders - https://uiverse.io/loaders
 6. Particle Assets - https://particles.casberry.in/
 7. UI Prompts - https://21st.dev/community/components
+8. Vector Image and Stickers - https://www.flaticon.com/
+9. Custom Location Map - https://terraink.app/
